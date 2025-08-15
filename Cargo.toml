@@ -1,0 +1,17 @@
+[package]
+name = "rust-101"
+version = "0.1.0"
+edition = "2021"
+
+
+[dependencies]
+anyhow = "1"
+thiserror = "1"
+# 비동기 실험용 (async_io.rs에서 사용)
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+# 예제 파싱용 (examples/json_parse.rs에서 사용)
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+# 벤치나 테스트 때만 필요한 게 있으면 여기에
